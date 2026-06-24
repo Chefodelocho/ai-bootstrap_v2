@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Graphify output — commit graph.json/report to share context with the team,
+# but keep local-only artifacts out.
+graphify-out/cost.json
+graphify-out/cache/
+.graphify_python
+
+# Local AI memory (entity/relation store) — keep machine-local by default.
+# Delete these two lines if your team wants to commit shared memory.
+.ai/memory/
+
+# Context Mode / session stores
+.context-mode/
+
+# CodeBurn / misc
+*.log
+.DS_Store

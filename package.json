@@ -1,0 +1,19 @@
+{
+  "name": "ai-bootstrap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified AI development template — one shared config of agents, skills, tools, and MCPs across RooCode, GitHub Copilot, and Claude Code.",
+  "type": "module",
+  "scripts": {
+    "bootstrap": "bash scripts/bootstrap.sh",
+    "sync": "node scripts/sync.mjs",
+    "graph": "[ -f \"$HOME/.local/bin/env\" ] && . \"$HOME/.local/bin/env\"; graphify .",
+    "graph:serve": "python -m graphify.serve graphify-out/graph.json",
+    "cost": "npx -y codeburn",
+    "memory:server": "npx -y @modelcontextprotocol/server-memory"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

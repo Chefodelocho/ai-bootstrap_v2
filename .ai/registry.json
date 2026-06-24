@@ -1,0 +1,85 @@
+{
+  "name": "ai-bootstrap",
+  "version": "1.0.0",
+  "description": "Unified AI development template shared across RooCode, GitHub Copilot, and Claude Code.",
+  "platforms": {
+    "claude": {
+      "enabled": true,
+      "instructionsFile": "CLAUDE.md",
+      "mcpFile": ".mcp.json",
+      "mcpKey": "mcpServers",
+      "agentsDir": ".claude/agents",
+      "skillsDir": ".claude/skills",
+      "commandsDir": ".claude/commands"
+    },
+    "copilot": {
+      "enabled": true,
+      "instructionsFile": ".github/copilot-instructions.md",
+      "mcpFile": ".vscode/mcp.json",
+      "mcpKey": "servers",
+      "mcpStdioType": true,
+      "chatmodesDir": ".github/chatmodes",
+      "promptsDir": ".github/prompts",
+      "instructionsDir": ".github/instructions",
+      "skillsDir": ".github/skills"
+    },
+    "roo": {
+      "enabled": true,
+      "instructionsFile": "AGENTS.md",
+      "mcpFile": ".roo/mcp.json",
+      "mcpKey": "mcpServers",
+      "modesFile": ".roomodes",
+      "rulesDir": ".roo/rules"
+    }
+  },
+  "mcpServers": [
+    {
+      "id": "memory",
+      "label": "Local Knowledge-Graph Memory",
+      "source": "@modelcontextprotocol/server-memory",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
+      "env": {
+        "MEMORY_FILE_PATH": "${workspaceFolder}/.ai/memory/memory.jsonl"
+      },
+      "notes": "Persistent local entity/relation memory. Tools 1+2 of the brief (local LLM memory context)."
+    },
+    {
+      "id": "graphify",
+      "label": "Graphify Code Knowledge Graph",
+      "source": "graphifyy[mcp] (PyPI)",
+      "command": "python",
+      "args": ["-m", "graphify.serve", "${workspaceFolder}/graphify-out/graph.json"],
+      "env": {},
+      "notes": "Query the codebase knowledge graph instead of grepping. Build with `npm run graph`."
+    },
+    {
+      "id": "context-mode",
+      "label": "Context Mode (tool-output sandbox + session memory)",
+      "source": "context-mode (npm, ELv2)",
+      "command": "npx",
+      "args": ["-y", "context-mode", "serve"],
+      "env": {},
+      "notes": "Sandboxes large tool output (~98% context reduction) and persists session memory."
+    }
+  ],
+  "skills": [
+    {
+      "id": "ponytail",
+      "label": "Ponytail (anti-over-engineering / YAGNI)",
+      "source": "github:DietrichGebert/ponytail",
+      "managed": "external",
+      "notes": "Installed by bootstrap; writes only the minimum the task needs."
+    }
+  ],
+  "tooling": [
+    {
+      "id": "codeburn",
+      "label": "CodeBurn (AI spend monitor)",
+      "source": "codeburn (npm)",
+      "command": "npx",
+      "args": ["-y", "codeburn"],
+      "notes": "Local-only AI cost/token dashboard. Run via `npm run cost`."
+    }
+  ]
+}

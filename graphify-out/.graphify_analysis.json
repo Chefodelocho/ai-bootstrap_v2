@@ -1,0 +1,291 @@
+{
+  "communities": {
+    "0": [
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_count_bullets",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_code_blocks",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_headings",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_inline_codes",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_paths",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_urls",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_rationale_42",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_read_file",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_bullets",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_code_blocks",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_headings",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_inline_codes",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_paths",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_urls",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult_add_error",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult_add_warning",
+      "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult_init"
+    ],
+    "1": [
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_count_bullets",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_code_blocks",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_headings",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_inline_codes",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_paths",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_extract_urls",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_rationale_42",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_read_file",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validate",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_bullets",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_code_blocks",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_headings",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_inline_codes",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_paths",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_urls",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult_add_error",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult_add_warning",
+      "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult_init"
+    ],
+    "2": [
+      "scripts_sync",
+      "scripts_sync_ai",
+      "scripts_sync_buildagents",
+      "scripts_sync_buildcommands",
+      "scripts_sync_buildinstructions",
+      "scripts_sync_buildmcp",
+      "scripts_sync_buildskills",
+      "scripts_sync_exists",
+      "scripts_sync_listfiles",
+      "scripts_sync_parsefrontmatter",
+      "scripts_sync_read",
+      "scripts_sync_registry",
+      "scripts_sync_resolvepath",
+      "scripts_sync_root",
+      "scripts_sync_serverentry",
+      "scripts_sync_write",
+      "scripts_sync_writejson"
+    ],
+    "3": [
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_backup_dir_for",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_build_compress_prompt",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_build_fix_prompt",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_call_claude",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_compress_file",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_is_sensitive_path",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_107",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_123",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_29",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_70",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_94",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_split_frontmatter",
+      "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_strip_llm_wrapper"
+    ],
+    "4": [
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_backup_dir_for",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_build_compress_prompt",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_build_fix_prompt",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_call_claude",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_compress_file",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_is_sensitive_path",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_107",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_123",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_29",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_70",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_rationale_94",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_split_frontmatter",
+      "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_strip_llm_wrapper"
+    ],
+    "5": [
+      "agents_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark",
+      "agents_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark_benchmark_pair",
+      "agents_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark_count_tokens",
+      "agents_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark_main",
+      "agents_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark_print_table",
+      "path",
+      "roo_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark",
+      "roo_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark_benchmark_pair",
+      "roo_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark_count_tokens",
+      "roo_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark_main",
+      "roo_skills_caveman_compress_scripts_benchmark_py_scripts_benchmark_print_table"
+    ],
+    "6": [
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_detect_file_type",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_is_code_line",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_is_json_content",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_is_yaml_content",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_101",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_33",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_38",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_47",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_63",
+      "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_should_compress"
+    ],
+    "7": [
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_detect_file_type",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_is_code_line",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_is_json_content",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_is_yaml_content",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_101",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_33",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_38",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_47",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_rationale_63",
+      "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_should_compress"
+    ],
+    "8": [
+      "agents_skills_caveman_compress_scripts_cli_py_scripts_cli",
+      "agents_skills_caveman_compress_scripts_cli_py_scripts_cli_main",
+      "agents_skills_caveman_compress_scripts_cli_py_scripts_cli_print_usage"
+    ],
+    "9": [
+      "roo_skills_caveman_compress_scripts_cli_py_scripts_cli",
+      "roo_skills_caveman_compress_scripts_cli_py_scripts_cli_main",
+      "roo_skills_caveman_compress_scripts_cli_py_scripts_cli_print_usage"
+    ],
+    "10": [
+      "agents_skills_caveman_compress_scripts_init_py_scripts_init",
+      "agents_skills_caveman_compress_scripts_init_py_scripts_init_rationale_1"
+    ],
+    "11": [
+      "roo_skills_caveman_compress_scripts_init_py_scripts_init",
+      "roo_skills_caveman_compress_scripts_init_py_scripts_init_rationale_1"
+    ],
+    "12": [
+      "agents_skills_caveman_compress_scripts_main_py_scripts_main"
+    ],
+    "13": [
+      "roo_skills_caveman_compress_scripts_main_py_scripts_main"
+    ]
+  },
+  "cohesion": {
+    "0": 0.21578947368421053,
+    "1": 0.21578947368421053,
+    "2": 0.23529411764705882,
+    "3": 0.21978021978021978,
+    "4": 0.21978021978021978,
+    "5": 0.32727272727272727,
+    "6": 0.2545454545454545,
+    "7": 0.2545454545454545,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0
+  },
+  "gods": [
+    {
+      "id": "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate",
+      "label": "validate()",
+      "degree": 10
+    },
+    {
+      "id": "roo_skills_caveman_compress_scripts_validate_py_scripts_validate_validate",
+      "label": "validate()",
+      "degree": 10
+    },
+    {
+      "id": "agents_skills_caveman_compress_scripts_compress_py_scripts_compress_compress_file",
+      "label": "compress_file()",
+      "degree": 8
+    },
+    {
+      "id": "roo_skills_caveman_compress_scripts_compress_py_scripts_compress_compress_file",
+      "label": "compress_file()",
+      "degree": 8
+    },
+    {
+      "id": "agents_skills_caveman_compress_scripts_detect_py_scripts_detect_detect_file_type",
+      "label": "detect_file_type()",
+      "degree": 7
+    },
+    {
+      "id": "roo_skills_caveman_compress_scripts_detect_py_scripts_detect_detect_file_type",
+      "label": "detect_file_type()",
+      "degree": 7
+    },
+    {
+      "id": "scripts_sync_write",
+      "label": "write()",
+      "degree": 6
+    },
+    {
+      "id": "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validationresult",
+      "label": "ValidationResult",
+      "degree": 5
+    },
+    {
+      "id": "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_headings",
+      "label": "validate_headings()",
+      "degree": 5
+    },
+    {
+      "id": "agents_skills_caveman_compress_scripts_validate_py_scripts_validate_validate_inline_codes",
+      "label": "validate_inline_codes()",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "backup_dir_for()",
+      "target": "Path",
+      "source_files": [
+        ".agents/skills/caveman-compress/scripts/compress.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 5 \u2192 community 3"
+    },
+    {
+      "source": "detect_file_type()",
+      "target": "Path",
+      "source_files": [
+        ".agents/skills/caveman-compress/scripts/detect.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 5 \u2192 community 6"
+    },
+    {
+      "source": "read_file()",
+      "target": "Path",
+      "source_files": [
+        ".agents/skills/caveman-compress/scripts/validate.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 5 \u2192 community 0"
+    },
+    {
+      "source": "backup_dir_for()",
+      "target": "Path",
+      "source_files": [
+        ".roo/skills/caveman-compress/scripts/compress.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 5 \u2192 community 4"
+    },
+    {
+      "source": "detect_file_type()",
+      "target": "Path",
+      "source_files": [
+        ".roo/skills/caveman-compress/scripts/detect.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 5 \u2192 community 7"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

@@ -1,0 +1,12 @@
+# Exclude documentation and markdown files so graphify runs without an API key.
+# Only source code files (scripts/*.mjs, hooks/*.js, etc.) are indexed.
+*.md
+*.txt
+*.json
+*.yaml
+*.yml
+*.toml
+*.sh
+*.ps1
+*.svg
+*.png
