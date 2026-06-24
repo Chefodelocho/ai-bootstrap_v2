@@ -13,6 +13,7 @@ graphify-out/cache/
 
 # Context Mode / session stores
 .context-mode/
+.github/context-mode/
 
 # CodeBurn / misc
 *.log
