@@ -24,11 +24,26 @@ A standardized, unified template for AI-assisted software projects. You define y
 
 ## Quick start
 
+### Using this as a GitHub template (recommended)
+
+1. Click **"Use this template"** → **"Create a new repository"** on GitHub.
+2. Clone your new repo and run:
+
 ```bash
-npm run bootstrap   # installs the external tools and generates every platform config
+npm run bootstrap   # installs tools and generates all platform configs
+npm run graph       # build the initial code knowledge graph
 ```
 
-Then open the project in any supported assistant. Useful commands:
+### Or clone directly
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ai-bootstrap_v2.git my-project
+cd my-project
+npm run bootstrap
+npm run graph
+```
+
+Then open the project in any supported assistant and start coding. Useful commands:
 
 ```bash
 npm run sync     # regenerate platform files after editing anything in .ai/
